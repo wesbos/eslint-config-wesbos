@@ -13,7 +13,7 @@
     "prettier"
   ],
   "main": "index.js",
-  "repository": "git@github.com:wesbos/eslint-config-wesbos.git",
+  "repository": "git+https://github.com/wesbos/eslint-config-wesbos.git",
   "author": "Wes bos <wes@wesbos.com>",
   "license": "MIT",
   "peerDependencies": {
